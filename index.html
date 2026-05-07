@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Restaurant Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">FOODIE</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION (CAROUSEL) -->
+<section id="home">
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://wallpapercave.com/wp/wp1874173.jpg" class="d-block w-100">
+      <div class="carousel-caption">
+        <h1>Delicious Food</h1>
+        <p>Experience the taste of perfection</p>
+        <button class="btn btn-primary">Order Now</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://source.unsplash.com/1600x600/?restaurant" class="d-block w-100">
+      <div class="carousel-caption">
+        <h1>Fresh Ingredients</h1>
+        <p>Quality you can trust</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://source.unsplash.com/1600x600/?dinner" class="d-block w-100">
+      <div class="carousel-caption">
+        <h1>Cozy Ambience</h1>
+        <p>Enjoy your meal with comfort</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="py-5">
+<div class="container">
+  <h1 class="text-center mb-4">OUR MENU</h1>
+
+  <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://i.pinimg.com/originals/46/1b/e3/461be3304ff7e8e02facebeb8c7290f6.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">STARTERS</h5>
+          <p class="card-text">START YOUR FOOD JOURNEY WITH OUR DELICIOUS STARTERS!!!😋😋</p>
+          <button class="btn btn-success" onclick="location.href='STARTERS.html'">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://b.zmtcdn.com/data/pictures/3/20936803/af31be1efe280299a39c8bee084ee0f9.png" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">BIRYANI</h5>
+          <p class="card-text">A BIRYANI IS NOT JUST FOOD IT'S AN EMOTION.....</p>
+          <button class="btn btn-success" onclick="location.href='BIRYANI.html'">Order</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://img.freepik.com/premium-photo/delicious-drinks_1199132-64478.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">DRINKS</h5>
+          <p class="card-text">Quench your thirst with our refreshing beverages!!!!!</p>
+          <button class="btn btn-success" onclick="location.href='DRINKS.html'">Order</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200"
+               class="img-fluid rounded shadow"
+               alt="Restaurant">
+        </div>
+
+        <div class="col-md-6 mt-4 mt-md-0">
+          <h2 class="fw-bold mb-3">About Us</h2>
+          <p>
+            We are passionate about delivering the best food experience.
+            Our chefs use the freshest ingredients to create mouth-watering dishes.
+          </p>
+
+          <button class="btn btn-dark">Read More</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+<!-- CONTACT FORM -->
+<section id="contact" class="py-5">
+<div class="container">
+  <h2 class="text-center mb-4">Contact Us</h2>
+
+  <form class="row g-3">
+    <div class="col-md-6">
+      <input type="text" class="form-control" placeholder="Your Name" required>
+    </div>
+
+    <div class="col-md-6">
+      <input type="email" class="form-control" placeholder="Your Email" required>
+    </div>
+
+    <div class="col-12">
+      <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+    </div>
+
+    <div class="col-12 text-center">
+      <button type="submit" class="btn btn-primary">SUBMIT</button>
+    </div>
+  </form>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+  <p class="mb-0">© 2026 Foodie Restaurant | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
